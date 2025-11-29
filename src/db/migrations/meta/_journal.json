@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1764359304013,
+      "tag": "0000_round_diamondback",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1764369866045,
+      "tag": "0001_parallel_squadron_supreme",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1764371501347,
+      "tag": "0002_worthless_toad_men",
+      "breakpoints": true
+    }
+  ]
+}
